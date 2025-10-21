@@ -1,0 +1,106 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, var(--fondo-1), var(--fondo-2));
+  margin: 0;
+  color: #333;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-align: center;
+}
+
+/* Título (marquesina) */
+.titulo {
+  font-size: 1.9rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, var(--rosa-claro), #ff99c8);
+  color: var(--blanco);
+  padding: 14px 10px;
+  border-radius: 0 0 16px 16px;
+  text-shadow: 2px 2px 6px rgba(214,51,132,0.3);
+  letter-spacing: 0.5px;
+}
+
+/* Grid del catálogo */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 26px;
+  padding: 36px;
+  max-width: 1200px;
+  margin: 20px auto;
+}
+
+/* Tarjeta del producto */
+.producto {
+  background: var(--blanco);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: transform 300ms ease, box-shadow 300ms ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.producto:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 14px 40px rgba(214,51,132,0.14);
+}
+
+/* Imagen */
+.producto img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.2));
+  padding: 8px;
+}
+
+/* Texto */
+.producto h3 {
+  margin: 12px 0 6px;
+  font-size: 1.1rem;
+  color: var(--rosa-oscuro);
+  line-height: 1.2;
+}
+
+.producto p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: var(--gris);
+}
+
+/* Precio */
+.precio {
+  margin-top: 10px;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #b30f5b;
+  background: linear-gradient(90deg, rgba(255,182,193,0.18), rgba(214,51,132,0.06));
+  padding: 6px 12px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+/* Botón de compra (opcional visual) */
+.boton {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(90deg,#ff6fa8,#d63384);
+  color: white;
+  box-shadow: 0 6px 18px rgba(214,51,132,0.12);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.boton:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(214,51,132,0.18); }
+
+/* Responsive tweaks */
+@media (max-width: 420px) {
+  .titulo { font-size: 1.2rem; padding: 10px; }
+  .producto img { height: 180px; }
+}
